@@ -42,7 +42,7 @@ em{font-family:'Raleway',serif;font-style:italic;font-weight:500;letter-spacing:
 .t-small{position:absolute;left:30%;bottom:-14px;width:26%;transform:rotate(6deg);padding:7px;border-radius:16px}
 .t-small img{border-radius:9px}
 .float-tag{position:absolute;z-index:3;background:#fff;color:var(--vino);font-family:'Inter Tight';font-weight:700;font-size:14px;padding:10px 16px;border-radius:14px;box-shadow:0 14px 30px rgba(92,10,30,.18);animation:float 4s ease-in-out infinite}
-.f1{top:28px;left:2%}.f2{top:120px;left:-4%;animation-delay:-1s!important}.f3{top:10%;right:-3%;animation-delay:-2s!important}.f4{bottom:-6px;right:2%;animation-delay:-3s!important}.f5{top:-14px;left:44%;animation-delay:-1.5s!important}
+.f1{top:28px;left:2%}.f2{top:120px;left:-4%;animation-delay:-1s!important}.f3{top:10%;right:-3%;animation-delay:-2s!important}.f4{bottom:8%;right:-3%;animation-delay:-3s!important}.f5{top:-14px;left:44%;animation-delay:-1.5s!important}
 @keyframes float{0%,100%{transform:translateY(0)}50%{transform:translateY(-8px)}}
 
 /* marquee */
@@ -190,7 +190,7 @@ footer{background:#2a0610;color:rgba(239,230,216,.6);text-align:center;padding:3
   .month-photo>img{height:360px}
   .t-over{right:0}
   .t-small{right:0}
-  .f2{left:0}.f3{right:0}.f5{left:40%}
+  .f2{left:0}.f3{right:0}.f4{right:0}.f5{left:40%}
   .feat{grid-template-columns:1fr}
   .guarantee{flex-direction:column;text-align:center}
   .sec{padding:76px 0}
